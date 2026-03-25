@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>❤️</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: black;
+            color: white;
+            flex-direction: column;
+            font-family: Arial;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        #content {
+            display: none;
+            text-align: center;
+        }
+
+        .heart {
+            font-size: 100px;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<button onclick="showContent()">Kliklə ❤️</button>
+
+<div id="content">
+    <div class="heart">🤍</div>
+    <p id="text">Burada romantik sözlər olacaq...</p>
+</div>
+
+<script>
+function showContent() {
+    document.querySelector("button").style.display = "none";
+    document.getElementById("content").style.display = "block";
+}
+</script>
+
+</body>
+</html>
